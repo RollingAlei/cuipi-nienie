@@ -1,0 +1,9 @@
+@mediapipe/tasks-vision
+Version: 0.10.14
+Source: https://www.npmjs.com/package/@mediapipe/tasks-vision
+License: Apache License 2.0
+Copyright The MediaPipe Authors.
+
+本目录为随项目分发的 MediaPipe Tasks Vision 运行库（vision_bundle.mjs 与 wasm/），
+用于在浏览器本地运行手部关键点识别，避免运行时访问外部 CDN。
+完整许可证：https://www.apache.org/licenses/LICENSE-2.0

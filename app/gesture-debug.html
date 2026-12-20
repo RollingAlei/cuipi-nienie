@@ -180,7 +180,7 @@ async function start(){
     try{await loadModel();}
     catch(e){
       btn.disabled=false;stopCam();
-      say('手部识别没加载出来：'+((e&&e.message)||e)+'。程序文件来自 cdn.jsdelivr.net，网络连不上时会失败。',true);
+      say('手部识别没加载出来：'+((e&&e.message)||e)+'。请确认 vendor/tasks-vision 与 vendor/hand-landmarker 文件完整，并通过启动脚本或本地服务打开本页。',true);
       return;
     }
   }
