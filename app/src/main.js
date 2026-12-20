@@ -136,5 +136,7 @@ function startSqueezeGame(THREE, RoomEnvironment) {
     gestures.draw();
   }
   window.__cuipiReady = true;
+  const readyFail = document.getElementById('fail');
+  if (readyFail) readyFail.hidden = true;
   requestAnimationFrame(frame);
 }
